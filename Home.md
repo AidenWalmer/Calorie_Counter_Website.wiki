@@ -3,7 +3,7 @@
 
 ### Week 1-3 (08/21/23):
  Progression:
-   - 
+   - Decide on the final topic through a topic proposal.
 
 ### Week 4 (09/11/23):
  Progression:
