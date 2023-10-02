@@ -3,9 +3,9 @@
 
 ### Week 1-3 (08/21/23):
 **Progression**:
-   * Decide on the final topic through a topic proposal.
+   * Decide on the final topic through a brief topic proposal.
 **Expected Future Progression**:
-   * Begin researching the chosen topic, a calorie-counting website.
+   * Begin the research phase on the chosen topic, a calorie-counting website.
 
 ### Week 4 (09/11/23):
  **Progression**:
@@ -19,10 +19,13 @@
    * Found applicable [food dataset](https://www.tensorflow.org/datasets/catalog/food101).  
    * Found applicable [image detection and training software](https://roboflow.com/), which utilizes multiple different APIs.
  **Expected Future Progression**:
-   *  
+   * Finalize the research phase and begin drafting a UI design concept for the website. 
 
 ### Week 6 (09/25/23):
-   *
+ **Progression**:
+   * Created a draft for the UI of the website
+ **Expected Future Progression**:
+   * Start development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
 
 ### Week 7 (10/02/23):
    * 
