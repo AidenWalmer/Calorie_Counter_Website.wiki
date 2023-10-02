@@ -2,7 +2,7 @@
    * Summarizes the project's weekly progression and plans for the week to come.
 
 ### Week 1-3 (08/21/23):
-**Progression**:
+   **Progression**:
    * Decide on the final topic through a brief topic proposal.
 
 <br>**Expected Future Progression**:</br>
