@@ -16,8 +16,8 @@
 
 ### Week 5 (09/18/23):
  **Progression**:
-   * Continued general research on 
-   * Also researched potential datasets,
+   * Found applicable [food dataset](https://www.tensorflow.org/datasets/catalog/food101).  
+   * Found applicable [image detection and training software](https://roboflow.com/), which utilizes multiple different APIs.
  **Expected Future Progression**:
    *  
 
