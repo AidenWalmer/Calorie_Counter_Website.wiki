@@ -26,7 +26,7 @@
 
 ### Week 6 (09/25/23):
 **Progression**:
-   * Created a draft for the UI of the website
+   * Drew up a paper draft of the UI for the website.
 
 <br>**Expected Future Progression**:</br>
    * Start development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
