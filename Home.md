@@ -1,5 +1,5 @@
 # Calorie Counter Website Weekly Progression!
-   * Summarize the progress of the project weekly and plans for the future week/tasks already accomplished.
+   * Summarizes the project's weekly progression and plans for the week to come.
 
 ### Week 1-3 (08/21/23):
 **Progression**:
