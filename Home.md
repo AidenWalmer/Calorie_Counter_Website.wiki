@@ -33,7 +33,7 @@
 
 ### Week 7 (10/02/23):
  **Progression**:
-   * Development of the website started...
+   - Development of the website started...
  
 <br>**Expected Future Progression**:</br>
    *
