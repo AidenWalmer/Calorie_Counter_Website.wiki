@@ -2,13 +2,13 @@
    - Summarize the progress of the project weekly and plans for the future week/tasks already accomplished 
 
 ### Week 1-3 (08/21/23):
- Progression:
+ * Progression:
    - 
 
 ### Week 4 (09/11/23):
  Progression:
-   - Begun generalized research on modern ways of calorie counting, breakthroughs in the world of digital calorie counting, and ways to improve current solutions.
-   - Drafted initial project proposal.
+   - Begun generalized research on modern ways of calorie counting, breakthroughs in the world of digital calorie counting, and ways to improve current solutions
+   - Drafted initial project proposal
  Expected Future Progression: 
    - Continue researching the topic (look for 
 
