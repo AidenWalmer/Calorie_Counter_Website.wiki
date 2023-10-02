@@ -28,7 +28,10 @@
    * Start development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
 
 ### Week 7 (10/02/23):
-   * 
+ **Progression**:
+   * Development of the website started...
+ **Expected Future Progression**:
+   *
 
 ### Week 8 (10/09/23):
    * 
