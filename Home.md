@@ -3,7 +3,7 @@
 
 ### Week 1-3 (08/21/23):
 **Progression**:
-   * Decide on the final topic through a brief topic proposal.
+   Decide on the final topic through a brief topic proposal.
 <br>**Expected Future Progression**:</br>
    * Begin the research phase on the chosen topic, a calorie-counting website.
 
