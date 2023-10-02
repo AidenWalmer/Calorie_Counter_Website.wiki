@@ -2,8 +2,9 @@
    - Summarize the progress of the project weekly and plans for the future week/tasks already accomplished 
 
 ### Week 1-3 (08/21/23):
-**Progression**:
+** Progression**:
    - Decide on the final topic through a topic proposal.
+** Expected Future Progression**:
 
 ### Week 4 (09/11/23):
  Progression:
