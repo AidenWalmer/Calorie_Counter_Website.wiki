@@ -8,15 +8,18 @@
    * Begin researching the chosen topic, a calorie-counting website.
 
 ### Week 4 (09/11/23):
- Progression:
+ **Progression**:
    * Begun generalized research on modern ways of calorie counting, breakthroughs in the world of digital calorie counting, and ways to improve current solutions.
    * Drafted initial project proposal.
- Expected Future Progression: 
+ **Expected Future Progression**: 
    * Continue researching the topic (searching for applicable datasets, APIs, and other software).
 
 ### Week 5 (09/18/23):
+ **Progression**:
    * Continued general research on 
-   * Also researched potential datasets, 
+   * Also researched potential datasets,
+ **Expected Future Progression**:
+   *  
 
 ### Week 6 (09/25/23):
    *
