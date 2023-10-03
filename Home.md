@@ -28,6 +28,7 @@
 ### Week 6 (09/25/23):
 **Progression**:
    * Designed a basic UI draft for the website on Paint.
+   * Finalized the research phase on the background /breakthroughs of online calorie counting
 
 <br>**Expected Future Progression**:</br>
    * Begin development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
