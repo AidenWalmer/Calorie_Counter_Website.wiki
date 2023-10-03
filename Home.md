@@ -3,7 +3,7 @@
 
 ### Week 1-3 (08/21/23):
 **Progression**:
-   * Decide on the final topic through a brief topic proposal.
+   * Decided on the final topic through a brief topic proposal.
 
 <br>**Expected Future Progression**:</br>
    * Begin the research phase on the chosen topic, a calorie-counting website.
@@ -12,6 +12,7 @@
 **Progression**:
    * Begun generalized research on modern ways of calorie counting, breakthroughs in the world of digital calorie counting, and ways to improve current solutions.
    * Drafted initial project proposal.
+   * Created a projected semester timeline for the project on Google Slides (with milestones).
 
 <br>**Expected Future Progression**:</br> 
    * Continue researching the topic (searching for applicable datasets, APIs, and other software).
@@ -26,7 +27,7 @@
 
 ### Week 6 (09/25/23):
 **Progression**:
-   * Drew up a paper draft of the UI for the website.
+   * Designed a basic UI draft for the website on Paint.
 
 <br>**Expected Future Progression**:</br>
    * Begin development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
