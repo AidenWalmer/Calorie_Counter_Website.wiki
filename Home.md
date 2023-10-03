@@ -36,7 +36,7 @@
    * Began development of the website's main UI (home page) using HTML, CSS, and PHP/JavaScript.
  
 <br>**Expected Future Progression**:</br>
-   *
+   * ___
 
 ### Week 8 (10/09/23):
    * 
