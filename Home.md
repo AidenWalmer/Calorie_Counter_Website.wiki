@@ -29,11 +29,11 @@
    * Drew up a paper draft of the UI for the website.
 
 <br>**Expected Future Progression**:</br>
-   * Start development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
+   * Begin development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
 
 ### Week 7 (10/02/23):
  **Progression**:
-   * Development of the website started...
+   * Began development of the website's main UI (home page) using HTML, CSS, and PHP/JavaScript.
  
 <br>**Expected Future Progression**:</br>
    *
