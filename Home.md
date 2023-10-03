@@ -8,7 +8,7 @@
 <br>**Expected Future Progression**:</br>
    * Begin the research phase on the chosen topic, a calorie-counting website.
 
-### Week 4 (09/11/23):
+## Week 4 (09/11/23):
 **Progression**:
    * Begun generalized research on modern ways of calorie counting, breakthroughs in the world of digital calorie counting, and ways to improve current solutions.
    * Drafted initial project proposal.
@@ -16,7 +16,7 @@
 <br>**Expected Future Progression**:</br> 
    * Continue researching the topic (searching for applicable datasets, APIs, and other software).
 
-### Week 5 (09/18/23):
+## Week 5 (09/18/23):
 **Progression**:
    * Found applicable [food dataset](https://www.tensorflow.org/datasets/catalog/food101).  
    * Found applicable [image detection and training software](https://roboflow.com/), which utilizes multiple different APIs.
