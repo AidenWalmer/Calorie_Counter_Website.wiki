@@ -1,6 +1,5 @@
 # Calorie Counter Website Weekly Progression
    * Summarizes the project's weekly progression and plans for the week to come.
-<br></br>
 
 ### Week 1-3 (08/21/23 --> 09/04/23):
 **Progression**:
