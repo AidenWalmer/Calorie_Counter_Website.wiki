@@ -23,11 +23,12 @@
    * Found applicable [image detection and training software](https://roboflow.com/), which utilizes multiple different APIs.
 
 <br>**Expected Future Progression**:</br>
-   * Finalize the research phase and begin drafting a UI design concept for the website. 
+   * Finalize the research phase 
+   * Begin drafting a UI design concept for the website. 
 
 ### Week 6 (09/25/23):
 **Progression**:
-   * Designed a basic UI draft for the website on Paint.
+   * Designed a concept UI draft for the website on Paint.
    * Finalized the research phase on the background /breakthroughs of online calorie counting
 
 <br>**Expected Future Progression**:</br>
