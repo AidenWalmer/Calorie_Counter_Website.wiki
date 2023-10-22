@@ -29,41 +29,73 @@
 ### Week 6 (09/25/23):
 **Progression**:
    * Designed a concept UI draft for the website on Paint.
-   * Finalized the research phase on the background /breakthroughs of online calorie counting
+   * Finalized the research phase on the background /breakthroughs of online calorie counting.
 
 <br>**Expected Future Progression**:</br>
    * Begin development of the website utilizing a mix of HTML, CSS, JavaScript, and PHP.
+   * Create a Calorie Counter logo.
 
 ### Week 7 (10/02/23):
  **Progression**:
    * Began development of the website's main UI (home page) using HTML, CSS, and PHP/JavaScript.
+   * Created a Calorie Counter logo design.
  
 <br>**Expected Future Progression**:</br>
-   * 
+   * Continue development of the main UI for the home page.
 
 ### Week 8 (10/09/23):
-   * 
+   * Further implementation of the main UI to improve the webpage's functionality and design.
+
+<br>**Expected Future Progression**:</br>
+   * Begin development for the login page.
+   * Implement a secure document uploader.
 
 ### Week 9 (10/16/23):
+   * Created a basic login page (HTML, CSS, and mock JavaScript completed, just lacking PHP for secured server-based login). 
+   * Document uploader implemented into the main UI.  
+
+<br>**Expected Future Progression**:</br>
+   * Display uploaded image onto the screen (Large img div on home page)
    * 
 
 ### Week 10 (10/23/23):
    * 
 
+<br>**Expected Future Progression**:</br>
+   * 
+
 ### Week 11 (10/30/23):
+   * 
+
+<br>**Expected Future Progression**:</br>
    * 
 
 ### Week 12 (11/06/23):
    * 
 
+<br>**Expected Future Progression**:</br>
+   * 
+
 ### Week 13 (11/13/23):
+   * 
+
+<br>**Expected Future Progression**:</br>
    * 
 
 ### Week 14 (11/20/23):
    *  
 
+<br>**Expected Future Progression**:</br>
+   * 
+
 ### Week 15 (11/27/23):
    * 
 
+<br>**Expected Future Progression**:</br>
+   * 
+
 ### Week 16 (12/04/23):
+   * 
+
+<br>**Expected Future Progression**:</br>
    * 
