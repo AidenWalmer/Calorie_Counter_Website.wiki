@@ -56,7 +56,8 @@
 
 <br>**Expected Future Progression**:</br>
    * Display uploaded image onto the screen (Large img div on home page)
-   * 
+   * Make website dynamic for smaller screens (phones) 
+   * Take photos directly from the computer 
 
 ### Week 10 (10/23/23):
    * 
