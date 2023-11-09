@@ -60,22 +60,26 @@
    * Take photos directly from the computer.
 
 ### Week 10 (10/23/23):
-   * 
+   * Are now able to take photos directly from the computer.
+   * Redesigned the login page, to better fit the rest of the website. 
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Set up the server side of the website (using Node.js)
 
 ### Week 11 (10/30/23):
-   * 
+   * Removed feature to take photos directly from the computer (front computer cameras are clunky and difficult to take pictures from).
+   * Set up the server side (using Node.js) 
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * See the uploaded image displayed in the img div.
+   * Store images on the server.
 
 ### Week 12 (11/06/23):
-   * 
+   * Can now see the uploaded image displayed in the img div. 
+   * Images are now stored on the server (in uploads).
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Photo gallery button displays previously uploaded photos 
 
 ### Week 13 (11/13/23):
    * 
