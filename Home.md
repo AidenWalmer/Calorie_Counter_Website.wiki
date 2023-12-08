@@ -64,11 +64,11 @@
    * Redesigned the login page, to better fit the rest of the website. 
 
 <br>**Expected Future Progression**:</br>
-   * Set up the server side of the website (using Node.js)
+   * Set up the server side of the website (using Node.js).
 
 ### Week 11 (10/30/23):
    * Removed feature to take photos directly from the computer (front computer cameras are clunky and difficult to take pictures from).
-   * Set up the server side (using Node.js) 
+   * Set up the server side (using Node.js).
 
 <br>**Expected Future Progression**:</br>
    * See the uploaded image displayed in the img div.
@@ -79,28 +79,30 @@
    * Images are now stored on the server (in uploads).
 
 <br>**Expected Future Progression**:</br>
-   * Photo gallery button displays previously uploaded photos 
+   * Photo gallery button displays previously uploaded photos.
 
 ### Week 13 (11/13/23):
-   * 
+   * Bugs with the image displaying properly inside the image div.
+   * Adjustments with code added bugs with images being stored on the server.
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Fix image display bug.
+   * Fix images not being stored on the server correctly bug.
 
 ### Week 14 (11/20/23):
-   *  
+   * Met with Capstone professor, Dr. Wang, to review the aforementioned bugs and fix these two features.
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Continue the debugging process.
 
 ### Week 15 (11/27/23):
-   * 
+   * Add further research and current website progression to the end-of-the-semester project document.
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Continue to add more information to the project's final semester documentation. 
 
 ### Week 16 (12/04/23):
-   * 
+   * Hopefully fix these two bugs!
 
 <br>**Expected Future Progression**:</br>
-   * 
+   * Then I can continue with further development (Databases, AI, New Features).
